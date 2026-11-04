@@ -5,11 +5,11 @@
 - enable some service
 - manage config files
 - uses GNU stow
-  - by default stow set the target to the parent dir of the stow directory
 
 # Other
 
 ## Downgrade package
+f
 ```
 sudo pacman -U ~/.cache/yay/xpadneo-dkms/xpadneo-dkms-0.9.8-1-any.pkg.tar.zst
 ```
@@ -21,12 +21,16 @@ ln --symbolic /home/yehrol/dotfiles/scripts/pi/pi-safe /home/yehrol/.local/bin/p
 systemctl --user enable --now hyprpolkitagent.service
 systemctl --user enable --now upower.service
 
+fix polkit issue on laptop
+```
+
+## Swapfile
+
+```
 swapfile
 btrfs subvolume create /swap
 btrfs filesystem mkswapfile --size 4g /swap/swapfile
 swapon /swap/swapfile
-
-fix polkit issue on laptop
 ```
 
 ## Make
@@ -46,6 +50,7 @@ set `MAKEFLAGS="--jobs=$(nproc)"` in /etc/makepkg.conf to use all core
 - add `grub-btrfs-overlayfs` to the end of the `HOOKS` array in `/etc/mkinitcpio.conf`, then `mkinitcpio -P` to regenerate initramfs
 
 ## Polkit
+
 - https://wiki.archlinux.org/title/Polkit#Bypass_password_prompt
 
 ```
