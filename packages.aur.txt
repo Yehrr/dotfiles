@@ -4,9 +4,7 @@
 snap-pac-grub
 
 # Cli
-btdu-bin
 
 #
-forticlient-vpn
 input-remapper-git
 visual-studio-code-bin

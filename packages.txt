@@ -9,6 +9,7 @@ brightnessctl
 cmake
 ddcutil
 efibootmgr
+eza
 git
 git-lfs
 grub

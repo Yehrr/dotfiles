@@ -5,6 +5,5 @@ xivlauncher
 protonplus
 
 #
-forticlient-vpn
 vesktop
 visual-studio-code-bin
