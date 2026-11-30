@@ -122,15 +122,15 @@ hl.window_rule({
     persistent_size = true,
 })
 
--- hl.window_rule({
---     name = "Thunar stayfocused",
---     match = {
---         class = "thunar|Thunar",
---         title = 'Attention|Rename "*.*"|Create Document from .*|New .* ...|Create New Folder'
---     },
+hl.window_rule({
+    name = "Thunar stayfocused",
+    match = {
+        class = "thunar|Thunar",
+        title = 'Attention|Rename "*.*"|Create Document from .*|New .* ...|Create New Folder'
+    },
 
---     stay_focused = true
--- })
+    stay_focused = true
+})
 
 hl.window_rule({
     name = "Thunar move right bottom",
