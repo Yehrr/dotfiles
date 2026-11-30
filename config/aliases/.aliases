@@ -1,10 +1,8 @@
-alias ls='ls --color'
-alias ll='ls -alF'
+alias ls='eza'
+alias ll='eza -alF'
+#alias ls='ls --color'
+#alias ll='ls -alF'
 alias grep='grep --color=auto'
-alias c='xclip -selection clipboard'
-
-# OpenHue
-alias h='openhue set room Chambre -b'
 
 # Kitty
 alias sshk='kitten ssh'
@@ -24,4 +22,5 @@ alias sw='grim -g "$(slurp)" - | swappy -f -'
 alias ndn='nvim "./daily-notes/$(date '+%Y-%m-%d').md"' # new daily note
 # TODO add a way to easily go to note dir ? (cd alias, zoxide, sym link, ...)
 
+# Hyprland
 alias logout='hyprctl dispatch "hl.dsp.exit()"'
