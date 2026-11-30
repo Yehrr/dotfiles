@@ -7,3 +7,8 @@ dimensions = { columns = 120, lines = 30 }
 [font]
 normal = { family = "JetBrainsMono Nerd Font" }
 size = 14
+
+[[keyboard.bindings]]
+key = "Return"
+mods = "Shift"
+chars = "\u001B\r"
